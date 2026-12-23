@@ -1,0 +1,1 @@
+print("Ahu simulator starting")
